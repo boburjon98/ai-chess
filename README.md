@@ -1,4 +1,6 @@
-# ai-chess
+﻿# ai-chess
+
+**[Live demo](https://boburjon98.github.io/ai-chess/)** · Play vs minimax engine
 
 Play White against a minimax engine (alpha-beta, depth 2) built on **chess.js**.
 
